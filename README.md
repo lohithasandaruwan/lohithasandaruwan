@@ -9,7 +9,7 @@ Graphic Designer · Videographer · Photographer · IEEE Volunteer
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge)](https://www.linkedin.com/in/lohitha-sandaruwan-519861220)
 [![Email](https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lohitha123sadaruwan@gmail.com)
 
-📍 Sri Lanka
+📍Sri Lanka
 
 </div>
 
