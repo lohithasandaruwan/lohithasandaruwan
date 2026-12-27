@@ -8,8 +8,7 @@ Machine Learning Developer · Generative AI · Agentic AI Developer<br>
 Graphic Designer · Videographer · Photographer · IEEE Volunteer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge)](https://www.linkedin.com/in/lohitha-sandaruwan-519861220)
-[![GitHub](https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&logo=github)](https://github.com/lohithasandaruwan)
-[![Email](https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lohitha123sadaruwan@gmail.com)
+
 
 📍 Rathnapura, Sri Lanka
 
