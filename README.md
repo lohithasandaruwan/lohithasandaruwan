@@ -1,15 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0A192F&height=220&section=header&text=Lohitha%20Sandaruwan&fontSize=46&fontColor=E6F1FF&fontAlignY=36&desc=Data%20Science%20Undergraduate%20%40%20SLTC&descAlignY=57&descSize=18" width="100%" alt="Lohitha Sandaruwan, Data Science Undergraduate at SLTC" />
+<img src="./hero.svg" width="100%" alt="Lohitha Sandaruwan, Aspiring Data Scientist" />
+<img src="./pipeline.svg" width="100%" alt="Collect, clean, analyze, model, visualize" />
 
 **IEEE Student Member · BCS Student Member**<br>
 Machine Learning Developer · Generative AI · Agentic AI Developer<br>
 Graphic Designer · Videographer · Photographer · IEEE Volunteer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A192F?style=for-the-badge)](https://www.linkedin.com/in/lohitha-sandaruwan-519861220)
+[![GitHub](https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&logo=github)](https://github.com/lohithasandaruwan)
 [![Email](https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lohitha123sadaruwan@gmail.com)
 
-📍Sri Lanka
+📍 Rathnapura, Sri Lanka
 
 </div>
 
